@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reportaje: La apuesta deportiva</title>
+    <style>
+        body {
+            font-family: 'Merriweather', 'Times New Roman', serif;
+            line-height: 1.6;
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 40px 20px;
+            background-color: #f9f7f1; /* Tono de papel antiguo */
+            color: #222;
+        }
+        header {
+            border-bottom: 4px solid #222;
+            border-top: 4px solid #222;
+            padding: 10px 0;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+        .newspaper-name {
+            font-size: 2.5em;
+            font-weight: 900;
+            text-align: center;
+            flex-grow: 1;
+            letter-spacing: 2px;
+        }
+        h1.titular {
+            font-size: 3.1em;
+            text-align: center;
+            line-height: 1.1;
+            margin: 10px 0 20px 0;
+            font-weight: 900;
+        }
+        .author {
+            text-align: left;
+            font-style: italic;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        .entradina {
+            font-size: 1.4em;
+            font-weight: normal;
+            text-align: justify;
+            margin-bottom: 40px;
+            padding: 0 40px;
+            line-height: 1.5;
+        }
+        .columns {
+            column-count: 3;
+            column-gap: 40px;
+            text-align: justify;
+        }
+        h3.ladino {
+            font-size: 1.3em;
+            text-transform: uppercase;
+            border-bottom: 1px solid #222;
+            margin-top: 0;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            break-after: avoid;
+        }
+        p {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .destacado {
+            font-size: 1.5em;
+            font-weight: bold;
+            font-style: italic;
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px 0;
+            border-top: 2px solid #222;
+            border-bottom: 2px solid #222;
+            break-inside: avoid;
+            line-height: 1.3;
+        }
+        .image-placeholder {
+            background-color: #e0e0e0;
+            border: 1px dashed #999;
+            text-align: center;
+            padding: 80px 20px;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #555;
+            break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .caption {
+            font-size: 0.85em;
+            font-style: italic;
+            margin-top: 8px;
+            text-align: center;
+            color: #444;
+            display: block;
+        }
+        .list-data {
+            background: #eee;
+            padding: 15px;
+            margin-bottom: 20px;
+            break-inside: avoid;
+        }
+        .list-data ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+        .list-data li {
+            margin-bottom: 5px;
+        }
+        
+        @media (max-width: 900px) {
+            .columns { column-count: 2; }
+        }
+        @media (max-width: 600px) {
+            .columns { column-count: 1; }
+            h1.titular { font-size: 2.5em; }
+            .entradina { padding: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span>Miércoles, 6 de Mayo de 2026</span>
+        <div class="newspaper-name">REPORTAJE ESPECIALIZADO</div>
+        <span>Edición Especial</span>
+    </header>
+
+    <h1 class="titular">La apuesta deportiva como el nuevo “botellón” silencioso</h1>
+    <div class="author">Autor: Brais Pérez Gómez</div>
+
+    <div class="entradina">
+        En los bancos de los campus de las universidades, la estampa parece rutinaria: grupos de jóvenes de 19 años absortos en sus teléfonos móviles. Sin embargo, no están consumiendo redes sociales ni repasando apuntes, están analizando el hándicap de una liga extranjera o la probabilidad de remontada en un set de tenis. Lo que antes era un estigma —el jugador de casino— hoy se ha transformado en el “analista” del grupo. “Casi todos metemos algo simbólico”, comenta un estudiante, “le da emoción, pero tampoco es lo principal”. El juego ha abandonado los locales de cristales tintados para colonizar el bolsillo de cada estudiante, convirtiéndose en una forma de socialización que, por su invisibilidad, Juan Lamas define como el nuevo “botellón” del siglo XXI. A nivel nacional, esta tendencia se confirma al alza: según la encuesta ESTUDES 2025, el 24,4% de los estudiantes de 14 a 18 años ha jugado dinero en el último año, lo que supone un incremento de casi tres puntos respecto al 21,5% de 2023.
+    </div>
+
+    <div class="columns">
+        
+        <p>Hace dos décadas, el juego se ligaba a entornos marginales. Hoy, es un accesorio de ocio plenamente integrado en el deporte. Para Juan Lamas, director técnico de FEJAR y director terapéutico de AGAJAS, este fenómeno guarda un paralelismo exacto con el consumo de alcohol: “El fenómeno del botellón en el alcohol es el mismo fenómeno que los salones de apuestas”.</p>
+        <p>Muchos empiezan simplemente por encajar. “En mi grupo de amigos era algo normal, era por no quedarme atrás”, confiesa un ex-apostador; “igual que la primera borrachera, era una forma de sentir que estabas dentro”. Esta normalización ha calado tanto que, ante la duda de gastar 20 euros en una noche de copas o en una combinada, varios estudiantes se inclinan por la apuesta: “El posible premio da más subidón que las copas”.</p>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./ruletasocial.jpg" style="width: 100%; height: auto; display: block;" alt="Jóvenes jugando ruleta">
+            <span class="caption">Un grupo de jóvenes comparte una sesión de ruleta en un salón de juegos, un espacio que ha sustituido al ocio tradicional por un entorno de “confort” con pantallas y estímulos constantes.</span>
+        </div>
+
+        <div class="destacado">
+            “Los jóvenes aprenden a ‘divertirse’ con las apuestas a través de los videojuegos; se está construyendo un hábito que posteriormente se extenderá a otras esferas”.<br><span style="font-size:0.7em; font-weight:normal;">— Sergio Fernández-Artamendi</span>
+        </div>
+
+        <p>Antes de las apuestas, muchos pasan por las loot boxes de los videojuegos, que Fernández-Artamendi, doctor internacional en psicología, define como un mecanismo de instauración de la conducta. Una vez en el mundo del azar, la velocidad es clave. Estudiantes actuales admiten participar en slots y ruleta porque “son rápidas”, “dan mucha adrenalina” y permiten aplicar supuestas estrategias. Los datos de 2025 muestran una paradoja generacional: mientras el consumo de alcohol (66,8%) y tabaco (19,1%) ha alcanzado mínimos históricos, las conductas adictivas ligadas a entornos digitales y de azar continúan ganando terreno entre los adolescentes.</p>
+
+        <p>Perder por un solo gol en el minuto 90 se procesa como un estímulo excitante. “Te deja con ganas de intentarlo otra vez”, admite un jugador actual. El ex-apostador recuerda cómo una múltiple fallida al final lo convenció de que estaba “a punto”, lo que le llevó a intentar recuperar lo perdido de forma impulsiva.</p>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./Bonoloto.jpg" style="width: 100%; height: auto; display: block;" alt="Entorno de local de apuestas">
+            <span class="caption">Estos espacios ofrecen un entorno de confort con pantallas gigantes y ofertas de consumo que atraen a los jóvenes.</span>
+        </div>
+
+        <div class="list-data">
+            <h3 class="ladino" style="border-bottom: none; margin-bottom: 5px;">El Lenguaje del “Analista”</h3>
+            <p style="margin-bottom: 10px;">Para despojar al juego de su carga negativa, se ha adoptado un glosario anglosajón:</p>
+            <ul>
+                <li><strong>Stake:</strong> Nivel de confianza que determina la cantidad arriesgada.</li>
+                <li><strong>Yield:</strong> Rendimiento neto de la inversión.</li>
+                <li><strong>Tipster:</strong> Pronosticador profesional. Muchos estudiantes los siguen en Telegram porque les hace sentir que “hay un método detrás”.</li>
+                <li><strong>Slot:</strong> Término moderno para las tragaperras.</li>
+            </ul>
+        </div>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./Tragaperras.jpg" style="width: 100%; height: auto; display: block;" alt="Máquina tragaperras moderna">
+            <span class="caption">La evolución de la slot tradicional. El diseño visual y auditivo de estas máquinas busca maximizar el refuerzo sensorial.</span>
+        </div>
+
+        <p>El refuerzo del juego desplaza conductas saludables, un proceso llamado saliencia. Un ex-jugador relata que llegó un punto en el que “o apostaba o estaba analizando apuestas... estar con alguien me resultaba menos estimulante si no había una apuesta de por medio”. Los jugadores actuales confiesan que ver deporte sin apostar se vuelve “menos intenso”, y para muchos, revisar los resultados es lo primero que hacen al despertar cada mañana.</p>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./ruleta%20en%20clase.jpg" style="width: 100%; height: auto; display: block;" alt="Estudiante usando portátil en clase">
+            <span class="caption">Un portátil muestra la ruleta en vivo en un pupitre de la USC mientras se imparte una clase magistral. Una adicción que no requiere abandonar el aula.</span>
+        </div>
+
+        <p>En facultades de Ingeniería o Economía, el juego se vende como una “prueba de conocimientos”. Los estudiantes creen que su conocimiento en mercados específicos les otorga una ventaja real frente a la casa. El ex-apostador admite que se sentía “superior intelectualmente” a quienes jugaban a la ruleta por el hecho de usar datos. “Creer que controlas algo diseñado para que pierdas es parte del problema”, reflexiona ahora.</p>
+
+        <p>El juego permite al alumno parecer atento mientras apuesta en la última fila. “Tiene ese punto de hacerlo sin que nadie lo note”, admite un estudiante. Al no haber olor o tambaleo, es fácil ocultar pérdidas. Un ex-jugador nos cuenta que logró esconder su actividad durante años mientras su vida financiera se desmoronaba; podía estar en clase pero “mentalmente estaba siguiendo resultados en directo”.</p>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./gastos.jpg" style="width: 100%; height: auto; display: block;" alt="Historial bancario">
+            <span class="caption">El rastro de una adicción silenciosa. Un historial bancario con múltiples cargos a plataformas de juego evidencia el “abismo económico” que suele ser el único signo de alarma para las familias.</span>
+        </div>
+
+        <div class="destacado">
+            “Al no haber signos externos como el olor o el tambaleo, los jugadores sufren en silencio durante años mientras el agujero económico se agranda”.<br><span style="font-size:0.7em; font-weight:normal;">— Sergio Fernández-Artamendi</span>
+        </div>
+
+        <p>La deuda rompe el silencio. Algunos estudiantes confiesan haber usado dinero de la matrícula o becas para apostar “pensando en recuperarlo rápido”. Para un joven ex-apostador, el final llegó con la acumulación de deudas y mentiras que ya no podía sostener. Al verbalizarlo, sintió “un alivio total, quitarse un peso de encima enorme”. Tras meses de abstinencia, el reto persiste. “Siempre está ahí la tentación cuando me junto con mis amigos y ellos apuestan”, explica el ex-jugador, aunque celebra haber recuperado la capacidad de disfrutar de “cosas sencillas”.</p>
+
+        <div class="list-data">
+            <h3 class="ladino" style="border-bottom: none; margin-bottom: 5px;">Datos de la Emergencia</h3>
+            <ul>
+                <li><strong>24,4%:</strong> Prevalencia total de juego con dinero en los últimos 12 meses.</li>
+                <li><strong>34,7%:</strong> Varones de 14-18 años que han jugado dinero.</li>
+                <li><strong>13,0%:</strong> Prevalencia del juego online en secundaria.</li>
+                <li><strong>14,3 años:</strong> Edad media de inicio en juego online.</li>
+            </ul>
+        </div>
+
+        <p>A pesar de que el marco legal en España prohíbe tajantemente el juego a menores de 18 años, las estadísticas revelan una realidad porosa. El 20,9% de los estudiantes admite haber jugado de forma presencial en el último año, lo que evidencia fallos en el control de acceso en locales físicos como administraciones de lotería o salones. En la modalidad online, el acceso llega al 13% de los alumnos, con una brecha de género drástica: el 20,7% de los chicos frente al 5,3% de las chicas.</p>
+        <p>Esta cifra se apoya en un “hueco legal” de difícil control físico: la suplantación de identidad. Los menores eluden los registros digitales utilizando el DNI y las tarjetas de crédito de sus padres. Sin embargo, los datos de la OEDA indican que el juego presencial es el canal más común para los menores, permitiendo que la conducta se consolide antes de alcanzar la mayoría de edad.</p>
+
+        <div style="margin: 20px 0; break-inside: avoid;">
+            <img src="./entrada%20prohida%20a%20menores.jpg" style="width: 100%; height: auto; display: block;" alt="Señal de prohibición a menores">
+            <span class="caption">La señalética de prohibición en la entrada de los salones de juego marca una barrera legal.</span>
+        </div>
+
+        <p>Desde 2014, se han implementado diversas acciones para mitigar riesgos, enfrentándose a la evolución de la industria:</p>
+        <ul>
+            <li><strong>Apuestas en vivo:</strong> Permite pronósticos continuos, aumentando el riesgo de impulsividad.</li>
+            <li><strong>Auto-prohibición:</strong> Registro voluntario para denegar el acceso.</li>
+            <li><strong>Control de marketing:</strong> Contrarrestadas por el uso de influencers y lenguaje profesional.</li>
+            <li><strong>Tratamiento:</strong> Las UCA y AGAJA ofrecen programas enfocados en reestructuración y control financiero (18-24 meses).</li>
+        </ul>
+        <p>El reto para la generación del campus es entender que el juego no es un examen. La normalización social ha convertido a la apuesta en un riesgo silencioso. Juan Lamas propone un mensaje para la Plaza de Vigo: “La barra de pan más cara del mundo”. El objetivo en 2026 debe ser despojar al juego de su aura de estrategia y devolverlo a su realidad: una actividad diseñada para que el usuario pierda.</p>
+
+    </div>
+
+</body>
+</html>
